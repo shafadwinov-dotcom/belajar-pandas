@@ -1,0 +1,9 @@
+﻿dimensi,kategori,porsi
+Occupation,Student,0.5053
+Occupation,Employee,0.3298
+Occupation,Self Employeed,0.1333
+Occupation,House Wife,0.0316
+Feedback,Positive,0.8105
+Feedback,Negative,0.1895
+Output,Yes,0.7614
+Output,No,0.2386

@@ -1,0 +1,8 @@
+﻿peran_kolom,kolom_di_data,dipakai_untuk
+Waktu,(tidak ada),tren tidak dapat dihitung
+Angka,"Age, Family size",dirata-ratakan
+Ordinal (rentang),Monthly Income,dikelompokkan dan diurutkan; tidak dijumlah/dirata-ratakan karena nilai aslinya tidak tersedia
+Kategori,"Gender, Marital Status, Occupation, Educational Qualifications",pengelompokan
+Wilayah,Pin code,identitas wilayah (bukan individu); dipakai untuk peringkat wilayah
+Identitas buatan,id_observasi (dari nomor baris),menghitung banyaknya observasi; bukan bukti individu unik
+Hasil,"Output, Feedback",diubah menjadi 0/1 untuk dihitung rasionya

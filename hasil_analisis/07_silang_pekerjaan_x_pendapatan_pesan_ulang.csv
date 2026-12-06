@@ -1,0 +1,5 @@
+﻿Occupation,No Income,Below Rs.10000,10001 To 25000,25001 To 50000,More Than 50000
+Employee,,0.3333,0.7619,0.6316,0.6207
+House Wife,0.7778,,,,
+Self Employeed,,,0.7,0.5455,0.6471
+Student,0.8607,1.0,0.8,1.0,1.0

@@ -1,0 +1,10 @@
+﻿kpi,nilai,satuan
+Jumlah observasi (baris survei),285.0,baris
+Tingkat pesan ulang,0.7614,rasio 0-1
+Tingkat feedback positif,0.8105,rasio 0-1
+Rata-rata usia (tahun),24.68,tahun
+Rata-rata ukuran keluarga (orang),3.27,orang
+Tingkat pesan ulang pada feedback positif,0.8745,rasio 0-1
+Tingkat pesan ulang pada feedback negatif,0.2778,rasio 0-1
+Baris duplikat penuh,0.0,baris
+Baris dengan profil demografis sama (indikasi lemah),41.0,baris
